@@ -96,6 +96,11 @@
         "defaultPosition": "left",
         "defaultPriority": 10
       }
+    },
+    "optionSchema": {
+      "imageUrl": {
+        "type": "string"
+      }
     }
   },
   "publishConfig": {

@@ -20,8 +20,9 @@ export default ((opts?: PageTitleOptions) => {
     const imageUrl = opts?.imageUrl ?? "/static/icon.png";
     return (
       <h2 class={classNames(displayClass, "page-title")}>
-        <a href={baseDir}>
-          <img src={imageUrl} alt={title} class="page-title-image" />
+        <a href={baseDir} class="page-title-link">
+          {imageUrl && <img src={imageUrl} alt={title} class="page-title-image" />}
+          {!imageUrl && "No url"}
         </a>
       </h2>
     );
@@ -29,7 +30,7 @@ export default ((opts?: PageTitleOptions) => {
 
   PageTitle.css = `
   .page-title {
-    font-size: 1.75rem;
+    font-size: 3.75rem;
     margin: 0;
     font-family: var(--titleFont);
   }
